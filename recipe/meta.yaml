@@ -3,7 +3,7 @@
 
 package:
   name: r-schtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 707c027bf92ee25d13582a7b9b6a8df40c9657a7cffc536e59d4e95111a878f8
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
